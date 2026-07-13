@@ -1,6 +1,6 @@
-# Tableau Governance Scanner
+# Tableau Governance Scanner v2.0
 
-**A Claude skill that audits Tableau Cloud or Server sites for governance and hygiene issues. Built for [Claude Desktop](https://claude.ai/download) and the [Tableau MCP](https://github.com/tableau/tableau-mcp). v1.1**
+A Claude skill that audits Tableau Cloud or Server sites for governance and hygiene issues. Built for [Claude Desktop](https://claude.ai/download) and the [Tableau MCP](https://github.com/tableau/tableau-mcp).
 
 ## How It Works
 
@@ -63,6 +63,9 @@ Long-Term Goals:
 - **Memory-aware.** Remembers last config and shows score changes between scans.
 - **Graceful degradation.** Proceeds when datasource/project APIs return 401.
 - **Validation phase.** Arithmetic, deduplication, and false-positive checks before output.
+- **Scheduled monitoring.** Set it and forget it. Get alerted only when scores drop or new issues appear.
+
+**Note on permissions:** Scheduled runs may prompt for tool approval the first time they access Tableau MCP endpoints. Run the task manually once ("Run now") to pre-approve the tools it needs. After that, future runs execute without interruption.
 
 ## Requirements
 
