@@ -1,6 +1,6 @@
 # Tableau Governance Scanner
 
-A Claude skill that audits Tableau Cloud or Server sites for governance and hygiene issues. Built for [Claude Desktop](https://claude.ai/download) and the [Tableau MCP](https://github.com/tableau/tableau-mcp).
+**A Claude skill that audits Tableau Cloud or Server sites for governance and hygiene issues. Built for [Claude Desktop](https://claude.ai/download) and the [Tableau MCP](https://github.com/tableau/tableau-mcp). v1.1**
 
 ## How It Works
 
